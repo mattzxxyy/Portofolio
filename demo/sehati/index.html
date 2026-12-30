@@ -12,50 +12,50 @@
 <link rel="stylesheet" href="assets/css/mahasiswa/detail-mahasiswa.css">
 <link rel="stylesheet" href="assets/css/umum/ponsel-sehati.css">
 <link rel="stylesheet" href="assets/css/umum/notifikasi-sidebar.css">
-<link rel="stylesheet" href="demo.css?v=clean-4f9d6ff">
-<script src="demo.js?v=clean-4f9d6ff" defer></script>
+<link rel="stylesheet" href="demo.css?v=bilingual-20261230">
+<script src="demo.js?v=bilingual-20261230" defer></script>
 </head>
 <body class="aplikasi-mahasiswa halaman-beranda">
 <div class="layout">
-<a class="lompat-konten" href="#konten">Langsung ke konten</a>
+<a class="lompat-konten" href="#konten" data-i18n="skip">Langsung ke konten</a>
 <div class="bilah-ponsel">
 <a class="merek-sehati" href="#konten" data-view="feed"><img src="logo.png" alt="" width="32" height="32"><span>seha<b>TI</b></span></a>
-<a class="cari-ponsel" href="#konten" data-view="notifications" aria-label="Notifikasi"><svg class="ikon-menu"><use href="assets/ikon/mahasiswa.svg#notifikasi"></use></svg></a>
-<button class="buka-menu" type="button" id="toggleMenu" aria-controls="menu-mahasiswa" aria-expanded="false" aria-label="Menu"><svg class="ikon-menu"><use href="assets/ikon/mahasiswa.svg#menu"></use></svg><span>Menu</span></button>
+<a class="cari-ponsel" href="#konten" data-view="notifications" aria-label="Notifikasi" data-i18n-label="notifications"><svg class="ikon-menu"><use href="assets/ikon/mahasiswa.svg#notifikasi"></use></svg></a>
+<button class="buka-menu" type="button" id="toggleMenu" aria-controls="menu-mahasiswa" aria-expanded="false" aria-label="Menu" data-i18n-label="menu"><svg class="ikon-menu"><use href="assets/ikon/mahasiswa.svg#menu"></use></svg><span data-i18n="menu">Menu</span></button>
 </div>
-<aside class="sidebar menu-interaktif" id="menu-mahasiswa" aria-label="Navigasi mahasiswa">
+<aside class="sidebar menu-interaktif" id="menu-mahasiswa" aria-label="Navigasi mahasiswa" data-i18n-label="studentNav">
 <div class="bagian-atas">
 <a class="merek-sehati" href="#konten" data-view="feed"><img src="logo.png" alt="" width="40" height="40"><span>seha<b>TI</b></span></a>
-<form class="pencarian" id="searchForm" role="search"><span class="ikon-cari"><svg class="ikon-menu"><use href="assets/ikon/mahasiswa.svg#cari"></use></svg></span><input type="search" name="q" placeholder="Cari di sehaTI" aria-label="Cari di sehaTI" maxlength="80"></form>
-<nav class="menu-utama" id="navigation" aria-label="Menu utama">
-<a class="tautan-menu" href="#konten" data-view="feed" aria-current="page"><svg class="ikon-menu"><use href="assets/ikon/mahasiswa.svg#beranda"></use></svg><span>Beranda</span></a>
-<a class="tautan-menu" href="#konten" data-view="notifications"><svg class="ikon-menu"><use href="assets/ikon/mahasiswa.svg#notifikasi"></use></svg><span>Notifikasi</span><span id="badge" class="demo-badge">2</span></a>
-<a class="tautan-menu" href="#konten" data-view="announcements"><svg class="ikon-menu"><use href="assets/ikon/mahasiswa.svg#pengumuman"></use></svg><span>Pengumuman</span></a>
-<a class="tautan-menu" href="#konten" data-view="friends"><svg class="ikon-menu"><use href="assets/ikon/mahasiswa.svg#teman"></use></svg><span>Teman</span></a>
-<a class="tautan-menu" href="#konten" data-view="messages"><svg class="ikon-menu"><use href="assets/ikon/mahasiswa.svg#pesan"></use></svg><span>Pesan</span></a>
-<a class="tautan-menu" href="#konten" data-view="rooms"><svg class="ikon-menu"><use href="assets/ikon/mahasiswa.svg#belajar"></use></svg><span>Ruang Belajar</span></a>
+<form class="pencarian" id="searchForm" role="search"><span class="ikon-cari"><svg class="ikon-menu"><use href="assets/ikon/mahasiswa.svg#cari"></use></svg></span><input type="search" name="q" placeholder="Cari di sehaTI" aria-label="Cari di sehaTI" data-i18n-placeholder="search" data-i18n-label="search" maxlength="80"></form>
+<nav class="menu-utama" id="navigation" aria-label="Menu utama" data-i18n-label="mainNav">
+<a class="tautan-menu" href="#konten" data-view="feed" aria-current="page"><svg class="ikon-menu"><use href="assets/ikon/mahasiswa.svg#beranda"></use></svg><span data-i18n="feed">Beranda</span></a>
+<a class="tautan-menu" href="#konten" data-view="notifications"><svg class="ikon-menu"><use href="assets/ikon/mahasiswa.svg#notifikasi"></use></svg><span data-i18n="notifications">Notifikasi</span><span id="badge" class="demo-badge">2</span></a>
+<a class="tautan-menu" href="#konten" data-view="announcements"><svg class="ikon-menu"><use href="assets/ikon/mahasiswa.svg#pengumuman"></use></svg><span data-i18n="announcements">Pengumuman</span></a>
+<a class="tautan-menu" href="#konten" data-view="friends"><svg class="ikon-menu"><use href="assets/ikon/mahasiswa.svg#teman"></use></svg><span data-i18n="friends">Teman</span></a>
+<a class="tautan-menu" href="#konten" data-view="messages"><svg class="ikon-menu"><use href="assets/ikon/mahasiswa.svg#pesan"></use></svg><span data-i18n="messages">Pesan</span></a>
+<a class="tautan-menu" href="#konten" data-view="rooms"><svg class="ikon-menu"><use href="assets/ikon/mahasiswa.svg#belajar"></use></svg><span data-i18n="rooms">Ruang Belajar</span></a>
 </nav>
-<button class="tulis-menu" type="button" data-compose>Buat Postingan</button>
-<nav class="menu-bantuan" aria-label="Bantuan dan pengaturan">
-<a class="tautan-menu" href="#konten" data-view="feedback"><svg class="ikon-menu"><use href="assets/ikon/mahasiswa.svg#masukan"></use></svg><span>Saran &amp; Masukan</span></a>
-<a class="tautan-menu" href="#konten" data-view="settings"><svg class="ikon-menu"><use href="assets/ikon/mahasiswa.svg#pengaturan"></use></svg><span>Pengaturan</span></a>
+<button class="tulis-menu" type="button" data-compose data-i18n="compose">Buat Postingan</button>
+<nav class="menu-bantuan" aria-label="Bantuan dan pengaturan" data-i18n-label="helpNav">
+<a class="tautan-menu" href="#konten" data-view="feedback"><svg class="ikon-menu"><use href="assets/ikon/mahasiswa.svg#masukan"></use></svg><span data-i18n="feedback">Saran &amp; Masukan</span></a>
+<a class="tautan-menu" href="#konten" data-view="settings"><svg class="ikon-menu"><use href="assets/ikon/mahasiswa.svg#pengaturan"></use></svg><span data-i18n="settings">Pengaturan</span></a>
 </nav>
 </div>
-<div class="profile"><a href="#konten" data-view="settings"><span class="sehati-avatar sehati-corak-0 avatar-menu">MT</span><span><strong>Mahasiswa TI</strong><small>Angkatan 2026</small></span></a></div>
+<div class="profile"><a href="#konten" data-view="settings"><span class="sehati-avatar sehati-corak-0 avatar-menu">MT</span><span><strong>Mahasiswa TI</strong><small data-i18n="cohort">Angkatan 2026</small></span></a></div>
 </aside>
 <div class="latar-menu-ponsel" id="backdrop" hidden aria-hidden="true"></div>
-<nav class="pintasan-ponsel" aria-label="Pintasan mahasiswa">
-<a href="#konten" data-view="feed"><svg class="ikon-menu"><use href="assets/ikon/mahasiswa.svg#beranda"></use></svg><span>Beranda</span></a>
-<a href="#konten" data-view="friends"><svg class="ikon-menu"><use href="assets/ikon/mahasiswa.svg#teman"></use></svg><span>Teman</span></a>
-<a href="#konten" data-view="messages"><svg class="ikon-menu"><use href="assets/ikon/mahasiswa.svg#pesan"></use></svg><span>Pesan</span></a>
-<a href="#konten" data-view="rooms"><svg class="ikon-menu"><use href="assets/ikon/mahasiswa.svg#belajar"></use></svg><span>Belajar</span></a>
+<nav class="pintasan-ponsel" aria-label="Pintasan mahasiswa" data-i18n-label="shortcuts">
+<a href="#konten" data-view="feed"><svg class="ikon-menu"><use href="assets/ikon/mahasiswa.svg#beranda"></use></svg><span data-i18n="feed">Beranda</span></a>
+<a href="#konten" data-view="friends"><svg class="ikon-menu"><use href="assets/ikon/mahasiswa.svg#teman"></use></svg><span data-i18n="friends">Teman</span></a>
+<a href="#konten" data-view="messages"><svg class="ikon-menu"><use href="assets/ikon/mahasiswa.svg#pesan"></use></svg><span data-i18n="messages">Pesan</span></a>
+<a href="#konten" data-view="rooms"><svg class="ikon-menu"><use href="assets/ikon/mahasiswa.svg#belajar"></use></svg><span data-i18n="learn">Belajar</span></a>
 </nav>
 <main class="konten-kolom" id="konten" tabindex="-1"><div class="isi-halaman">
-<header class="kepala-linimasa"><div><h1 id="heading">Beranda</h1><p id="subheading">Postingan terbaru mahasiswa TI</p></div><div class="demo-header-actions"><button class="tombol-tulis" data-compose id="composeButton">Buat Postingan</button><a class="demo-exit" id="exitDemo" href="../../index.html#proyek"><svg class="ikon-beranda" aria-hidden="true"><use href="assets/ikon/mahasiswa.svg#keluar"></use></svg><span>Keluar dari Live Demo</span></a></div></header>
+<header class="kepala-linimasa"><div><h1 id="heading">Beranda</h1><p id="subheading">Postingan terbaru mahasiswa TI</p></div><div class="demo-header-actions"><div class="demo-language" role="group" aria-label="Pilihan bahasa" data-i18n-label="language"><button type="button" data-lang="id" lang="id" aria-pressed="true" aria-label="Bahasa Indonesia">ID</button><button type="button" data-lang="en" lang="en" aria-pressed="false" aria-label="English">EN</button></div><button class="tombol-tulis" data-compose id="composeButton" data-i18n="compose">Buat Postingan</button><a class="demo-exit" id="exitDemo" href="../../index.html#proyek"><svg class="ikon-beranda" aria-hidden="true"><use href="assets/ikon/mahasiswa.svg#keluar"></use></svg><span data-i18n="exit">Keluar dari Live Demo</span></a></div></header>
 <div id="view" aria-live="polite"></div>
 </div></main>
 </div>
-<dialog id="buat-postingan" class="kartu-penulis dialog-interaktif" aria-labelledby="judulBuatPostingan"><header class="kepala-penulis"><h2 id="judulBuatPostingan">Buat Postingan</h2><button class="tutup-penulis" type="button" data-close aria-label="Tutup">×</button></header><form id="postForm"><div class="penulis-aktif"><span class="avatar-profil">MT</span><strong>Mahasiswa TI</strong></div><label for="isiPostingan">Isi postingan</label><textarea id="isiPostingan" name="isi" rows="5" maxlength="1000" placeholder="Apa yang ingin kamu bagikan?" required></textarea><div class="hitung-isi">Maksimal 1.000 karakter</div><label for="kategoriPostingan">Kategori</label><select id="kategoriPostingan" name="kategori"><option>Cerita</option><option>Diskusi</option><option>Pertanyaan</option></select><footer class="kaki-penulis"><button class="batal-penulis" type="button" data-close>Batal</button><button class="tombol-tulis" type="submit">Terbitkan</button></footer></form></dialog>
+<dialog id="buat-postingan" class="kartu-penulis dialog-interaktif" aria-labelledby="judulBuatPostingan"><header class="kepala-penulis"><h2 id="judulBuatPostingan" data-i18n="compose">Buat Postingan</h2><button class="tutup-penulis" type="button" data-close aria-label="Tutup" data-i18n-label="close">×</button></header><form id="postForm"><div class="penulis-aktif"><span class="avatar-profil">MT</span><strong>Mahasiswa TI</strong></div><label for="isiPostingan" data-i18n="body">Isi postingan</label><textarea id="isiPostingan" name="isi" rows="5" maxlength="1000" placeholder="Apa yang ingin kamu bagikan?" data-i18n-placeholder="share" required></textarea><div class="hitung-isi" data-i18n="limit">Maksimal 1.000 karakter</div><label for="kategoriPostingan" data-i18n="category">Kategori</label><select id="kategoriPostingan" name="kategori"><option value="story" data-i18n="story">Cerita</option><option value="discussion" data-i18n="discussion">Diskusi</option><option value="question" data-i18n="question">Pertanyaan</option></select><footer class="kaki-penulis"><button class="batal-penulis" type="button" data-close data-i18n="cancel">Batal</button><button class="tombol-tulis" type="submit" data-i18n="publish">Terbitkan</button></footer></form></dialog>
 <div id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>
