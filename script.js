@@ -26,8 +26,8 @@ function jalankanKetikNama() {
     backDelay: 1100,
     startDelay: 300,
     smartBackspace: false,
-    loop: true,
-    showCursor: true,
+    loop: false,
+    showCursor: false,
     cursorChar: "|",
   });
 }
@@ -52,5 +52,29 @@ if (tombolKontak && pesanKontak && tutupPesanKontak) {
 
   tutupPesanKontak.addEventListener("click", function () {
     pesanKontak.classList.add("d-none");
+  });
+}
+
+// Preserve the current section when switching languages and close mobile navigation after a selection.
+document.querySelectorAll("[data-language-switch]").forEach(link => {
+  link.addEventListener("click", event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) return;
+    const hash = window.location.hash;
+    if (hash && document.getElementById(hash.slice(1))) {
+      event.preventDefault();
+      const target = new URL(link.getAttribute("href"), window.location.href);
+      target.hash = hash;
+      window.location.assign(target.toString());
+    }
+  });
+});
+const menuNavigasi = document.getElementById("menuNavigasi");
+if (menuNavigasi) {
+  menuNavigasi.querySelectorAll('.nav-link[href^="#"]').forEach(link => {
+    link.addEventListener("click", () => {
+      if (window.innerWidth < 992 && menuNavigasi.classList.contains("show") && typeof bootstrap !== "undefined") {
+        bootstrap.Collapse.getOrCreateInstance(menuNavigasi, {toggle:false}).hide();
+      }
+    });
   });
 }

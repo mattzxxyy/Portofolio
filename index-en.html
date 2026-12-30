@@ -4,15 +4,15 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Matius Simorangkir, Information Technology student at Universitas Sumatera Utara. Web, backend, database and C programming projects." />
-    <title>Matius Simorangkir | Information Technology Portfolio</title>
+    <meta name="description" content="Matius Simorangkir, Information Technology student at Universitas Sumatera Utara. Explore my academic web development, backend, database, and C programming projects." />
+    <title>Matius Simorangkir | IT Student &amp; Backend Development</title>
     <link
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
       rel="stylesheet"
       integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
       crossorigin="anonymous"
     />
-    <link rel="stylesheet" href="style.css?v=projects-20261230" />
+    <link rel="stylesheet" href="style.css?v=responsive-20261230" />
     <link rel="icon" href="assets/favicon.jpg" />
   </head>
   <body data-bs-spy="scroll" data-bs-target="#menuNavigasi">
@@ -33,6 +33,11 @@
             mattzxxyy
           </a>
 
+          <!-- Mobile language control -->
+          <div class="btn-group btn-group-sm language-switch mobile-language d-inline-flex d-lg-none ms-auto me-2" role="group" aria-label="Language selection">
+              <a class="btn btn-outline-light" href="index.html" lang="id" data-language-switch >ID</a>
+              <a class="btn btn-light" href="index-en.html" lang="en" data-language-switch aria-current="page">EN</a>
+            </div>
           <!-- Tombol untuk membuka dan menutup menu pada layar kecil -->
           <button
             class="navbar-toggler border-0"
@@ -59,7 +64,7 @@
             </span>
           </button>
           <div class="collapse navbar-collapse" id="menuNavigasi">
-            <ul class="navbar-nav mx-lg-auto gap-2 gap-lg-4 py-3 py-lg-0">
+            <ul class="navbar-nav mx-lg-auto gap-2 gap-xl-4 py-3 py-lg-0">
               <li class="nav-item">
                 <a
                   href="#beranda"
@@ -121,14 +126,14 @@
                 </a>
               </li>
             </ul>
-            <div class="btn-group btn-group-sm me-lg-3 mb-2 mb-lg-0" role="group" aria-label="Language selection">
-              <a class="btn btn-outline-light" href="index.html" lang="id" >ID</a>
-              <a class="btn btn-light" href="index-en.html" lang="en" aria-current="page">EN</a>
+            <div class="btn-group btn-group-sm language-switch d-none d-lg-inline-flex me-lg-3" role="group" aria-label="Language selection">
+              <a class="btn btn-outline-light" href="index.html" lang="id" data-language-switch >ID</a>
+              <a class="btn btn-light" href="index-en.html" lang="en" data-language-switch aria-current="page">EN</a>
             </div>
             <a
-              href="cv/Matius_Simorangkir_CV_EN.pdf?v=cv-20261230"
+              href="cv/Matius_Simorangkir_CV_EN.pdf?v=formal-20261230"
               download
-              class="btn btn-primary tombol-aksen tombol-cv d-none d-lg-inline-flex rounded-pill border-2 px-3 py-2"
+              class="btn btn-primary tombol-aksen tombol-cv d-inline-flex rounded-pill border-2 px-3 py-2"
             >
               Download CV
             </a>
@@ -167,12 +172,12 @@
                 </span>
               </h1>
               <p class="status-beranda h4 fw-semibold mb-1">
-                Information Technology Student at Universitas Sumatera Utara
+                Information Technology Student | Aspiring Backend Developer
               </p>
               <div class="row g-0">
                 <div class="col-12 col-lg-10">
                   <p class="deskripsi-beranda text-body-secondary mb-3 mb-lg-4">
-                    I’m Matius Christian Samas Simorangkir, a first-year IT student interested in backend and web development. I learn by building projects, from responsive interfaces to database-backed features. Through sehaTI, a team project, I gained hands-on experience with PHP, MySQL, authentication and CRUD. I’m now growing my programming fundamentals and exploring cybersecurity.
+                    I’m a first-year Information Technology student at Universitas Sumatera Utara (USU). I enjoy building practical web applications and exploring how server-side systems work. Through sehaTI, I have gained hands-on experience with PHP, MySQL, authentication, and database-backed features.
                   </p>
                 </div>
               </div>
@@ -182,7 +187,7 @@
                 <li>
                   <a
                     href="#proyek"
-                    class="btn btn-primary tombol-aksen tombol-beranda tombol-proyek position-relative z-0 overflow-hidden border-2 rounded-1 px-3 py-2 fw-semibold text-capitalize"
+                    class="btn btn-primary tombol-aksen tombol-beranda tombol-proyek position-relative z-0 overflow-hidden border-2 rounded-1 px-3 py-2 fw-semibold"
                   >
                     <span
                       class="isian-tombol position-absolute top-0 start-0 w-100 h-100 z-n1"
@@ -194,22 +199,22 @@
                 <li>
                   <a
                     href="#kontak"
-                    class="btn btn-primary tombol-aksen tombol-beranda position-relative z-0 overflow-hidden border-2 rounded-1 px-3 py-2 fw-semibold text-capitalize"
+                    class="btn btn-primary tombol-aksen tombol-beranda position-relative z-0 overflow-hidden border-2 rounded-1 px-3 py-2 fw-semibold"
                   >
                     <span
                       class="isian-tombol position-absolute top-0 start-0 w-100 h-100 z-n1"
                       aria-hidden="true"
                     ></span>
-                    Get in Touch
+                    Get in touch
                   </a>
                 </li>
               </ul>
             </div>
-            <div class="col-12 col-lg-5 order-1 order-lg-2">
+            <div class="hero-portrait col-12 col-lg-5 order-1 order-lg-2">
               <div
                 class="row g-0 justify-content-center justify-content-lg-start"
               >
-                <div class="col-10 col-sm-8 col-md-7 col-lg-12">
+                <div class="hero-photo-frame col-10 col-sm-8 col-md-7 col-lg-12">
                   <div class="ratio ratio-1x1 z-0">
                     <div class="bingkai-foto rounded-circle p-0">
                       <img
@@ -284,7 +289,7 @@
                 <div class="col-12 col-sm-6">
                   <div class="rincian-diri h-100 pt-2 pb-3 border-bottom">
                     <span class="label-rincian d-block small fw-semibold mb-2">
-                      Study Level
+                      Year of Study
                     </span>
                     <p
                       class="isi-rincian small fw-medium lh-base text-break mb-0"
@@ -296,7 +301,7 @@
                 <div class="col-12 col-sm-6">
                   <div class="rincian-diri h-100 pt-2 pb-3 border-bottom">
                     <span class="label-rincian d-block small fw-semibold mb-2">
-                      Based In
+                      Location
                     </span>
                     <p
                       class="isi-rincian small fw-medium lh-base text-break mb-0"
@@ -320,7 +325,7 @@
                 <div class="col-12 col-sm-6">
                   <div class="rincian-diri h-100 pt-2 pb-3 border-bottom">
                     <span class="label-rincian d-block small fw-semibold mb-2">
-                      Degree Program
+                      Program of Study
                     </span>
                     <p
                       class="isi-rincian small fw-medium lh-base text-break mb-0"
@@ -337,7 +342,7 @@
                     <p
                       class="isi-rincian small fw-medium lh-base text-break mb-0"
                     >
-                      Web development, backend engineering and cybersecurity
+                      Web development, backend engineering, and cybersecurity
                     </p>
                   </div>
                 </div>
@@ -349,7 +354,7 @@
                     <p
                       class="isi-rincian small fw-medium lh-base text-break mb-0"
                     >
-                      PHP, MySQL, JavaScript and programming fundamentals
+                      PHP, MySQL, JavaScript, and programming fundamentals
                     </p>
                   </div>
                 </div>
@@ -359,7 +364,7 @@
                   href="#kemampuan"
                   class="btn btn-primary tombol-aksen rounded-1 border-2 px-4 py-2 fw-semibold d-inline-flex align-items-center gap-2"
                 >
-                  See My Skills
+                  Explore My Skills
                   <svg
                     width="18"
                     height="18"
@@ -383,14 +388,14 @@
 
       <!-- Kemampuan: daftar teknologi yang sedang dipelajari -->
       <section
-        class="bagian py-5 min-vh-100 d-flex align-items-center"
+        class="bagian py-5 d-flex align-items-center"
         id="kemampuan"
       >
         <div class="pembungkus-bagian container px-4">
           <div class="text-center mb-5">
             <h2 class="fw-bold judul-kemampuan mb-2">Technical Skills</h2>
             <p class="mb-0">
-              Technologies I use in academic projects and continue to learn.
+              Technologies I have used in coursework and team projects, and continue to explore.
             </p>
           </div>
           <div class="row g-4">
@@ -403,13 +408,13 @@
                 >
                   <span
                     class="tingkat-kemampuan badge rounded-pill border px-3 py-2 fw-semibold"
-                    >Practicing</span
+                    >Foundations</span
                   >
                   <h3 class="nama-kemampuan fw-bold mt-3 mb-3 fs-4">HTML</h3>
                   <p
                     class="deskripsi-kemampuan text-body-secondary mb-0 lh-base"
                   >
-                    Building semantic page structures, navigation and forms.
+                    Building semantic page structures, navigation, and accessible form elements.
                   </p>
                 </div>
               </div>
@@ -423,13 +428,13 @@
                 >
                   <span
                     class="tingkat-kemampuan badge rounded-pill border px-3 py-2 fw-semibold"
-                    >Learning</span
+                    >Foundations</span
                   >
                   <h3 class="nama-kemampuan fw-bold mt-3 mb-3 fs-4">CSS</h3>
                   <p
                     class="deskripsi-kemampuan text-body-secondary mb-0 lh-base"
                   >
-                    Practicing responsive layouts, visual styling and animation.
+                    Creating responsive layouts, visual styles, and simple animations.
                   </p>
                 </div>
               </div>
@@ -443,7 +448,7 @@
                 >
                   <span
                     class="tingkat-kemampuan badge rounded-pill border px-3 py-2 fw-semibold"
-                    >Learning</span
+                    >Foundations</span
                   >
                   <h3 class="nama-kemampuan fw-bold mt-3 mb-3 fs-4">
                     JavaScript
@@ -451,7 +456,7 @@
                   <p
                     class="deskripsi-kemampuan text-body-secondary mb-0 lh-base"
                   >
-                    Practicing DOM manipulation, event handling and interactive interfaces.
+                    Working with DOM manipulation, event handling, and interactive interfaces.
                   </p>
                 </div>
               </div>
@@ -459,27 +464,27 @@
             <div class="col-12 col-md-6 col-lg-4">
               <div class="card kartu-kemampuan h-100 position-relative z-0 border border-2 rounded-4 overflow-hidden">
                 <div class="card-body p-4 position-relative z-2 d-flex flex-column align-items-start">
-                  <span class="tingkat-kemampuan badge rounded-pill border px-3 py-2 fw-semibold">Learning by building</span>
+                  <span class="tingkat-kemampuan badge rounded-pill border px-3 py-2 fw-semibold">Project Practice</span>
                   <h3 class="nama-kemampuan fw-bold mt-3 mb-3 fs-4">PHP &amp; PDO</h3>
-                  <p class="deskripsi-kemampuan text-body-secondary mb-0 lh-base">Working with server-side authentication, sessions, prepared statements and CRUD in a group project.</p>
+                  <p class="deskripsi-kemampuan text-body-secondary mb-0 lh-base">Applying server-side authentication, sessions, PDO prepared statements, and CRUD operations in a team project.</p>
                 </div>
               </div>
             </div>
             <div class="col-12 col-md-6 col-lg-4">
               <div class="card kartu-kemampuan h-100 position-relative z-0 border border-2 rounded-4 overflow-hidden">
                 <div class="card-body p-4 position-relative z-2 d-flex flex-column align-items-start">
-                  <span class="tingkat-kemampuan badge rounded-pill border px-3 py-2 fw-semibold">Learning by building</span>
+                  <span class="tingkat-kemampuan badge rounded-pill border px-3 py-2 fw-semibold">Project Practice</span>
                   <h3 class="nama-kemampuan fw-bold mt-3 mb-3 fs-4">MySQL / MariaDB</h3>
-                  <p class="deskripsi-kemampuan text-body-secondary mb-0 lh-base">Practicing database schemas, relational queries and persistent application data.</p>
+                  <p class="deskripsi-kemampuan text-body-secondary mb-0 lh-base">Working with relational database schemas, SQL queries, and persistent application data.</p>
                 </div>
               </div>
             </div>
             <div class="col-12 col-md-6 col-lg-4">
               <div class="card kartu-kemampuan h-100 position-relative z-0 border border-2 rounded-4 overflow-hidden">
                 <div class="card-body p-4 position-relative z-2 d-flex flex-column align-items-start">
-                  <span class="tingkat-kemampuan badge rounded-pill border px-3 py-2 fw-semibold">Learning by building</span>
+                  <span class="tingkat-kemampuan badge rounded-pill border px-3 py-2 fw-semibold">Project Practice</span>
                   <h3 class="nama-kemampuan fw-bold mt-3 mb-3 fs-4">C &amp; Git</h3>
-                  <p class="deskripsi-kemampuan text-body-secondary mb-0 lh-base">Practicing programming fundamentals in C and collaborating on code with Git and GitHub.</p>
+                  <p class="deskripsi-kemampuan text-body-secondary mb-0 lh-base">Practicing programming fundamentals in C and using Git and GitHub to manage project code.</p>
                 </div>
               </div>
             </div>
@@ -492,34 +497,34 @@
         <div class="pembungkus-bagian container px-4">
           <div class="text-center mb-4 mb-lg-5">
             <h2 class="fw-bold mb-3">Selected <span class="aksen-proyek">Projects.</span></h2>
-            <p class="text-body-secondary pengantar-proyek mx-auto mb-0">A selection of my web development projects and programming exercises.</p>
+            <p class="text-body-secondary pengantar-proyek mx-auto mb-0">Explore my featured team project and selected programming exercises.</p>
           </div>
 
           <article class="project-feature">
             <div class="project-feature-copy">
               <div class="project-kicker"><span class="project-dot"></span>FEATURED PROJECT</div>
-              <p class="project-meta">Team project · 2026</p>
+              <p class="project-meta">Academic team project · 2026</p>
               <h3 class="project-name"><img src="demo/sehati/logo.png" alt="" width="44" height="44"> sehaTI</h3>
-              <p class="project-subtitle">Student Social Network</p>
-              <p class="project-description">A platform for USU Information Technology students to share information, build friendships, and learn together.</p>
-              <div class="project-role"><span>My contribution</span><strong>Backend development</strong></div>
-              <ul class="project-stack list-unstyled" aria-label="Technology"><li>PHP</li><li>MySQL</li><li>PDO</li><li>JavaScript</li><li>Bootstrap</li></ul>
+              <p class="project-subtitle">Student Social Networking Platform</p>
+              <p class="project-description">A web application designed to help USU’s 2026 Information Technology cohort share information, connect with peers, and learn together.</p>
+              <div class="project-role"><span>My role</span><strong>Backend contributor</strong></div>
+              <ul class="project-stack list-unstyled" aria-label="Technology stack"><li>PHP</li><li>MySQL</li><li>PDO</li><li>JavaScript</li><li>Bootstrap</li></ul>
               <div class="project-actions">
                 <a class="project-action project-action-primary" href="demo/sehati/index.html?lang=en">Live Demo <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
                 <a class="project-action project-action-secondary" href="https://github.com/mattzxxyy/sehaTI" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6M16 6l6 6-6 6M14 3l-4 18"/></svg> Source Code</a>
               </div>
-              <p class="project-footnote">Browser demo with fictional data. The original PHP/MySQL backend is available on GitHub for local setup.</p>
+              <p class="project-footnote">The browser demo uses fictional data. The original PHP/MySQL backend and local setup instructions are available on GitHub.</p>
             </div>
             <div class="project-feature-visual">
               <div class="project-window">
-                <a class="project-window-link" href="demo/sehati/index.html?lang=en" aria-label="Preview the sehaTI interface"></a>
+                <a class="project-window-link" href="demo/sehati/index.html?lang=en" aria-label="Open the sehaTI live demo"></a>
                 <div class="project-window-bar" aria-hidden="true">
                   <span class="window-lights"><i></i><i></i><i></i></span>
                   <span class="window-address">sehaTI</span>
                   <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg>
                 </div>
                 <div class="project-window-preview" inert aria-hidden="true">
-                  <iframe src="demo/sehati/index.html" title="sehaTI interface" tabindex="-1" loading="lazy"></iframe>
+                  <iframe src="demo/sehati/index.html" title="sehaTI application preview (Indonesian)" tabindex="-1" loading="lazy"></iframe>
                 </div>
               </div>
             </div>
@@ -531,7 +536,7 @@
               <span class="lab-heading">
                 <span class="lab-kicker">COURSEWORK</span>
                 <span class="lab-title">C Programming Lab</span>
-                <span class="lab-description">6 programming exercises · Source code and program output</span>
+                <span class="lab-description">6 programming exercises with source code and sample output</span>
               </span>
               <span class="lab-toggle"><span class="lab-closed">View exercises</span><span class="lab-open">Hide exercises</span><svg aria-hidden="true" class="lab-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
             </summary>
@@ -544,21 +549,21 @@
                   target="_blank"
                   rel="noopener noreferrer"
                   class="gambar-proyek-link d-block"
-                  aria-label="View Personal Profile Program screenshot"
+                  aria-label="View Personal Information Program screenshot"
                 >
                   <div class="ratio ratio-21x9">
                     <img
                       src="assets/proyek-biodata.png"
                       class="card-img-top gambar-proyek w-100 h-100 object-fit-contain"
-                      alt="Personal Profile Program preview"
+                      alt="Personal Information Program preview"
                       loading="lazy"
                     />
                   </div>
                 </a>
                 <div class="card-body d-flex flex-column p-3">
-                  <h3 class="judul-proyek h6 fw-bold mb-2">Personal Profile Program</h3>
+                  <h3 class="judul-proyek h6 fw-bold mb-2">Personal Information Program</h3>
                   <p class="deskripsi-proyek small lh-base mb-3">
-                    A simple program that displays a name, age and height.
+                    Displays a user’s name, age, and height.
                   </p>
                   <p class="materi-proyek mb-3 small lh-base">
                     <strong>Concepts:</strong> Variables, input/output, data types
@@ -596,7 +601,7 @@
                 <div class="card-body d-flex flex-column p-3">
                   <h3 class="judul-proyek h6 fw-bold mb-2">Rectangle Calculator</h3>
                   <p class="deskripsi-proyek small lh-base mb-3">
-                    Calculates the area and perimeter from user-provided dimensions.
+                    Calculates a rectangle’s area and perimeter from its dimensions.
                   </p>
                   <p class="materi-proyek mb-3 small lh-base">
                     <strong>Concepts:</strong> Arithmetic operators, input/output
@@ -634,7 +639,7 @@
                 <div class="card-body d-flex flex-column p-3">
                   <h3 class="judul-proyek h6 fw-bold mb-2">ASCII Character Checker</h3>
                   <p class="deskripsi-proyek small lh-base mb-3">
-                    Detects lowercase and uppercase letters and displays ASCII codes.
+                    Identifies uppercase and lowercase letters and displays their ASCII values.
                   </p>
                   <p class="materi-proyek mb-3 small lh-base">
                     <strong>Concepts:</strong> Characters, conditionals, logical operators
@@ -672,7 +677,7 @@
                 <div class="card-body d-flex flex-column p-3">
                   <h3 class="judul-proyek h6 fw-bold mb-2">Number Series</h3>
                   <p class="deskripsi-proyek small lh-base mb-3">
-                    Sums integers from 1 to a user-provided limit.
+                    Calculates the sum of integers from 1 to a user-defined limit.
                   </p>
                   <p class="materi-proyek mb-3 small lh-base">
                     <strong>Concepts:</strong> For loops, input validation
@@ -715,7 +720,7 @@
                     Group Project
                   </span>
                   <p class="deskripsi-proyek small lh-base mb-3">
-                    Finds the largest of several input numbers.
+                    Finds the maximum value in a set of input numbers.
                   </p>
                   <p class="materi-proyek mb-3 small lh-base">
                     <strong>Concepts:</strong> Loops, comparisons, conditions
@@ -745,7 +750,7 @@
                     <img
                       src="assets/proyek-analisis-teks.png"
                       class="card-img-top gambar-proyek w-100 h-100 object-fit-contain"
-                      alt="Preview Program Analisis Teks"
+                      alt="Text Analyzer preview"
                       loading="lazy"
                     />
                   </div>
@@ -753,7 +758,7 @@
                 <div class="card-body d-flex flex-column p-3">
                   <h3 class="judul-proyek h6 fw-bold mb-2">Text Analyzer</h3>
                   <p class="deskripsi-proyek small lh-base mb-3">
-                    Counts characters, words, spaces, commas and full stops.
+                    Counts characters, words, spaces, commas, and periods in text.
                   </p>
                   <p class="materi-proyek mb-3 small lh-base">
                     <strong>Concepts:</strong> While loops, getchar, switch
@@ -782,10 +787,10 @@
                 Let’s <span class="teks-aksen">Connect.</span>
               </h2>
               <p class="deskripsi-kontak mb-4 fs-6 lh-lg">
-                I’m open to learning opportunities, internship discussions and collaborating on student projects.
+                I’m open to internship opportunities, student project collaborations, and conversations about software development.
               </p>
               <p class="catatan-kontak mb-0 small lh-base">
-                Feel free to reach out by email, GitHub or Instagram.
+                You can reach me by email, GitHub, or Instagram.
               </p>
               <button
                 type="button"
@@ -834,7 +839,7 @@
                   <div>
                     <h3 class="nama-kontak h6 fw-semibold mb-1">Email</h3>
                     <p class="keterangan-kontak mb-0 small lh-base">
-                      For project and internship conversations
+                      For internships, projects, and professional inquiries
                     </p>
                   </div>
                   <span
@@ -889,7 +894,7 @@
             &copy; 2026 Matius. All rights reserved.
           </p>
           <p class="mb-0 small text-body-secondary">
-            Built with HTML, CSS and JavaScript.
+            Built with HTML, CSS, and JavaScript.
           </p>
           <a
             href="#beranda"
@@ -908,7 +913,7 @@
       crossorigin="anonymous"
     ></script>
     <script src="https://unpkg.com/typed.js@2.0.15/dist/typed.umd.js"></script>
-    <script src="script.js"></script>
+    <script src="script.js?v=responsive-20261230"></script>
   </body>
 </html>
 

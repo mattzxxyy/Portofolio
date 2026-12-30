@@ -827,3 +827,94 @@ section[id] {
 #proyek .project-window {position:relative}
 #proyek .project-window-link {position:absolute;inset:0;z-index:2;display:block;border-radius:14px}
 #proyek .project-window-link:focus-visible {outline:3px solid #f9a8d4;outline-offset:-4px}
+
+/* Shared responsive refinements for Indonesian and English editions */
+header .navbar .container {gap:.4rem}
+header .logo {white-space:nowrap}
+header .navbar-nav {align-items:flex-start}
+header .navbar .tombol-cv {align-items:center;justify-content:center;white-space:nowrap;min-height:42px}
+header .language-switch .btn {min-width:36px;min-height:34px;display:inline-flex;align-items:center;justify-content:center}
+#beranda .teks-beranda {min-width:0;}
+#beranda .status-beranda {font-size:clamp(1.05rem,2.0vw,1.45rem);line-height:1.32;margin-bottom:.65rem!important;text-wrap:balance}
+#beranda .deskripsi-beranda {font-size:clamp(.94rem,1.35vw,1.06rem);line-height:1.7;color:#c4b5d1!important}
+#beranda h1, #beranda h1 .nama-beranda {font-size:clamp(2.2rem,4.1vw,3.35rem)}
+#beranda h1 {line-height:1.15;margin-bottom:.55rem!important}
+#beranda .nama-beranda {padding-right:.28em}
+#beranda .daftar-tombol-beranda .btn {min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+#beranda .hero-photo-frame{max-width:490px}
+#tentang .isi-rincian {overflow-wrap:anywhere;word-break:normal!important}
+#tentang .rincian-diri {border-color:rgba(216,180,254,.22)!important}
+#kemampuan .kartu-kemampuan .card-body {min-height:198px}
+#kemampuan .nama-kemampuan {line-height:1.25;text-wrap:balance}
+#kemampuan .deskripsi-kemampuan {line-height:1.6!important;overflow-wrap:break-word}
+#kemampuan .tingkat-kemampuan {white-space:normal;line-height:1.25;text-align:left}
+#proyek .project-description {font-size:clamp(.9rem,1.3vw,.99rem)}
+#proyek .project-role {overflow-wrap:anywhere}
+#proyek .project-window-preview {aspect-ratio:16/10}
+#proyek .lab-heading {flex:1}
+#kontak .tautan-kontak {min-width:0}
+#kontak .tautan-kontak > div {min-width:0}
+#kontak .keterangan-kontak {overflow-wrap:anywhere}
+@media (min-width:992px) {
+  header .navbar-nav {align-items:center;gap:clamp(.3rem,1.35vw,1.5rem)!important}
+  header .navbar-nav .nav-link {font-size:clamp(.84rem,1.16vw,1rem);white-space:nowrap;padding-inline:.45rem}
+  #beranda {min-height:min(760px,calc(100svh - 5rem))}
+}
+@media (min-width:992px) and (max-width:1199.98px) {
+  header .navbar .container {padding-inline:1rem!important}
+  header .logo {font-size:1.3rem!important}
+  header .navbar-nav {gap:.2rem!important}
+  header .navbar-nav .nav-link {padding-inline:.35rem}
+  header .language-switch {margin-right:.55rem!important}
+  header .tombol-cv {font-size:.84rem;padding-inline:.65rem!important}
+  #proyek .project-feature {gap:1.75rem;padding:1.75rem}
+}
+@media(max-width:991.98px) {
+  header .navbar .container {padding-inline:clamp(.8rem,3vw,1.5rem)!important}
+  header #menuNavigasi.show,header #menuNavigasi.collapsing {padding-bottom:.75rem}
+  header #menuNavigasi .tombol-cv {margin:.1rem 0 .35rem}
+  header #menuNavigasi .navbar-nav {gap:.25rem!important}
+  header #menuNavigasi .nav-link {padding:.6rem .2rem}
+  #beranda {min-height:auto;padding-block:clamp(2rem,6vw,4rem)!important}
+  #beranda .hero-photo-frame {max-width:clamp(224px,42vw,340px)}
+  #beranda .deskripsi-beranda {max-width:min(90%,580px);margin-inline:auto;text-wrap:pretty}
+  #beranda .isi-beranda {gap:1.25rem}
+  #tentang .judul-tentang,#tentang .label-tentang {text-align:center}
+  #tentang .data-diri {margin-top:.5rem}
+  #tentang .data-diri + div {text-align:center}
+  #kemampuan .kartu-kemampuan .card-body {min-height:172px}
+  #proyek .project-feature-visual {max-width:none}
+  #proyek .project-feature {gap:1.25rem}
+  #kontak .row {--bs-gutter-y:2rem}
+}
+@media(max-width:575.98px) {
+  header .logo {font-size:1.12rem!important;margin-right:.25rem}
+  header .language-switch {margin-right:.15rem!important}
+  header .language-switch .btn {min-width:34px;min-height:32px;font-size:.75rem}
+  header .navbar-toggler {padding:.35rem .2rem}
+  #beranda .container,.bagian .container {padding-inline:clamp(.95rem,4.2vw,1.5rem)!important}
+  #beranda .hero-photo-frame {max-width:244px}
+  #beranda h1,#beranda h1 .nama-beranda {font-size:clamp(2rem,9vw,2.6rem)}
+  #beranda .deskripsi-beranda {max-width:100%;margin-inline:auto}
+  #beranda .daftar-tombol-beranda {gap:.65rem!important}
+  #beranda .daftar-tombol-beranda .btn{font-size:.88rem;padding-inline:.9rem!important}
+  #tentang .data-diri {--bs-gutter-y:.65rem}
+  #tentang .rincian-diri {padding-top:.45rem!important;padding-bottom:.75rem!important}
+  #kemampuan .kartu-kemampuan .card-body {min-height:auto;padding:1.25rem!important}
+  #kemampuan .nama-kemampuan {margin-bottom:.65rem!important}
+  #proyek .project-feature {padding:1.05rem;gap:1.15rem}
+  #proyek .project-actions {gap:.45rem}
+  #proyek .project-actions a {padding:.65rem .75rem;font-size:.82rem}
+  #proyek .project-window-preview {aspect-ratio:16/11}
+  #proyek .project-window-preview iframe {width:250%;height:250%;transform:scale(.4)}
+  #proyek .lab-title {font-size:1rem}
+  #proyek .lab-description {font-size:.75rem}
+  #proyek .lab-summary {padding:.9rem .8rem}
+  #kontak .tautan-kontak {padding-block:1rem!important}
+  #kontak .deskripsi-kontak {line-height:1.65!important}
+}
+@media(max-width:340px) {
+  header .logo {font-size:1rem!important}
+  header .language-switch .btn {min-width:30px;padding-inline:.37rem}
+  #proyek .project-actions .project-action {flex:1 1 100%}
+}

@@ -11,7 +11,7 @@
       integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
       crossorigin="anonymous"
     />
-    <link rel="stylesheet" href="style.css?v=projects-20261230" />
+    <link rel="stylesheet" href="style.css?v=responsive-20261230" />
     <link rel="icon" href="assets/favicon.jpg" />
   </head>
   <body data-bs-spy="scroll" data-bs-target="#menuNavigasi">
@@ -32,6 +32,11 @@
             mattzxxyy
           </a>
 
+          <!-- Mobile language control -->
+          <div class="btn-group btn-group-sm language-switch mobile-language d-inline-flex d-lg-none ms-auto me-2" role="group" aria-label="Pilihan bahasa">
+              <a class="btn btn-light" href="index.html" lang="id" data-language-switch aria-current="page">ID</a>
+              <a class="btn btn-outline-light" href="index-en.html" lang="en" data-language-switch >EN</a>
+            </div>
           <!-- Tombol untuk membuka dan menutup menu pada layar kecil -->
           <button
             class="navbar-toggler border-0"
@@ -58,7 +63,7 @@
             </span>
           </button>
           <div class="collapse navbar-collapse" id="menuNavigasi">
-            <ul class="navbar-nav mx-lg-auto gap-2 gap-lg-4 py-3 py-lg-0">
+            <ul class="navbar-nav mx-lg-auto gap-2 gap-xl-4 py-3 py-lg-0">
               <li class="nav-item">
                 <a
                   href="#beranda"
@@ -120,14 +125,14 @@
                 </a>
               </li>
             </ul>
-            <div class="btn-group btn-group-sm me-lg-3 mb-2 mb-lg-0" role="group" aria-label="Pilihan bahasa">
-              <a class="btn btn-light" href="index.html" lang="id" aria-current="page">ID</a>
-              <a class="btn btn-outline-light" href="index-en.html" lang="en" >EN</a>
+            <div class="btn-group btn-group-sm language-switch d-none d-lg-inline-flex me-lg-3" role="group" aria-label="Pilihan bahasa">
+              <a class="btn btn-light" href="index.html" lang="id" data-language-switch aria-current="page">ID</a>
+              <a class="btn btn-outline-light" href="index-en.html" lang="en" data-language-switch >EN</a>
             </div>
             <a
-              href="cv/CV_Matius.pdf?v=cv-20261230"
+              href="cv/CV_Matius.pdf?v=formal-20261230"
               download
-              class="btn btn-primary tombol-aksen tombol-cv d-none d-lg-inline-flex rounded-pill border-2 px-3 py-2"
+              class="btn btn-primary tombol-aksen tombol-cv d-inline-flex rounded-pill border-2 px-3 py-2"
             >
               Unduh CV
             </a>
@@ -181,7 +186,7 @@
                 <li>
                   <a
                     href="#proyek"
-                    class="btn btn-primary tombol-aksen tombol-beranda tombol-proyek position-relative z-0 overflow-hidden border-2 rounded-1 px-3 py-2 fw-semibold text-capitalize"
+                    class="btn btn-primary tombol-aksen tombol-beranda tombol-proyek position-relative z-0 overflow-hidden border-2 rounded-1 px-3 py-2 fw-semibold"
                   >
                     <span
                       class="isian-tombol position-absolute top-0 start-0 w-100 h-100 z-n1"
@@ -193,7 +198,7 @@
                 <li>
                   <a
                     href="#kontak"
-                    class="btn btn-primary tombol-aksen tombol-beranda position-relative z-0 overflow-hidden border-2 rounded-1 px-3 py-2 fw-semibold text-capitalize"
+                    class="btn btn-primary tombol-aksen tombol-beranda position-relative z-0 overflow-hidden border-2 rounded-1 px-3 py-2 fw-semibold"
                   >
                     <span
                       class="isian-tombol position-absolute top-0 start-0 w-100 h-100 z-n1"
@@ -204,11 +209,11 @@
                 </li>
               </ul>
             </div>
-            <div class="col-12 col-lg-5 order-1 order-lg-2">
+            <div class="hero-portrait col-12 col-lg-5 order-1 order-lg-2">
               <div
                 class="row g-0 justify-content-center justify-content-lg-start"
               >
-                <div class="col-10 col-sm-8 col-md-7 col-lg-12">
+                <div class="hero-photo-frame col-10 col-sm-8 col-md-7 col-lg-12">
                   <div class="ratio ratio-1x1 z-0">
                     <div class="bingkai-foto rounded-circle p-0">
                       <img
@@ -382,7 +387,7 @@
 
       <!-- Kemampuan: daftar teknologi yang sedang dipelajari -->
       <section
-        class="bagian py-5 min-vh-100 d-flex align-items-center"
+        class="bagian py-5 d-flex align-items-center"
         id="kemampuan"
       >
         <div class="pembungkus-bagian container px-4">
@@ -917,7 +922,7 @@
       crossorigin="anonymous"
     ></script>
     <script src="https://unpkg.com/typed.js@2.0.15/dist/typed.umd.js"></script>
-    <script src="script.js"></script>
+    <script src="script.js?v=responsive-20261230"></script>
   </body>
 </html>
 
