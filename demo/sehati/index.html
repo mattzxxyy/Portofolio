@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore a safe, interactive browser demonstration of the sehaTI student social network.">
+<title>sehaTI | Interactive Project Demo</title>
+<link rel="icon" href="logo.png"><link rel="stylesheet" href="demo.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="demo-banner"><span><strong>Interactive project demo</strong> · Fictitious data · Runs entirely in your browser</span><a href="../../index.html#proyek">← Back to portfolio</a></div>
+<div class="shell">
+<aside class="sidebar">
+  <a class="brand" href="#main"><img src="logo.png" alt=""><span>seha<span class="brand-ti">TI</span><small>Student community</small></span></a>
+  <div class="side-label">WORKSPACE</div>
+  <nav id="navigation" aria-label="Demo navigation">
+    <button data-view="feed" aria-current="page"><span class="nav-icon" aria-hidden="true">⌂</span> Feed</button>
+    <button data-view="friends"><span class="nav-icon" aria-hidden="true">♙</span> Friends</button>
+    <button data-view="messages"><span class="nav-icon" aria-hidden="true">✉</span> Messages</button>
+    <button data-view="rooms"><span class="nav-icon" aria-hidden="true">▤</span> Study rooms</button>
+    <button data-view="notifications"><span class="nav-icon" aria-hidden="true">◉</span> Notifications <span id="badge" class="badge">2</span></button>
+    <button data-view="admin"><span class="nav-icon" aria-hidden="true">⚙</span> Admin preview</button>
+  </nav>
+  <div class="sidebar-bottom"><div class="avatar blue">D</div><div><strong>Demo Student</strong><small>Information Technology</small></div></div>
+  <button id="reset" class="outline reset">Reset demo</button>
+</aside>
+<main id="main" tabindex="-1">
+  <header class="page-header"><div><p class="eyebrow">PROJECT SHOWCASE</p><h1 id="heading">Community feed</h1><p id="subheading">See what classmates are discussing.</p></div><a class="outline source" href="https://github.com/mattzxxyy/sehaTI" target="_blank" rel="noopener">View PHP/MySQL source ↗</a></header>
+  <div id="view" aria-live="polite"></div>
+  <footer class="footer">This is a front-end demonstration inspired by the original sehaTI academic group project. It is not the live PHP/MySQL application and does not connect to a server, real accounts, or student records.</footer>
+</main>
+<aside class="context"><div class="card context-card"><span class="eyebrow">ABOUT THE PROJECT</span><h2>Learn together, grow together.</h2><p>sehaTI was built to help students in the same IT cohort connect, share knowledge and collaborate.</p><div class="tags"><span>PHP</span><span>PDO</span><span>MySQL</span><span>JavaScript</span></div><hr><span class="eyebrow">TRY IT</span><ol><li>Write a post or like one.</li><li>Accept a friend request or send a demo message.</li><li>Join a study room and reply.</li><li>Explore the admin preview.</li></ol></div><div class="card context-card"><h3>Privacy by design</h3><p>All names and content here are examples. Reset the demo whenever you like. Nothing is sent to a backend.</p></div></aside>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="demo.js" defer></script>
+</body>
+</html>
