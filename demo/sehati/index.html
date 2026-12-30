@@ -1,37 +1,63 @@
 <!doctype html>
-<html lang="en">
+<html lang="id">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Explore a safe, interactive browser demonstration of the sehaTI student social network.">
-<title>sehaTI | Interactive Project Demo</title>
-<link rel="icon" href="logo.png"><link rel="stylesheet" href="demo.css">
-</head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<div class="demo-banner"><span><strong>Interactive project demo</strong> · Fictitious data · Runs entirely in your browser</span><a href="../../index.html#proyek">← Back to portfolio</a></div>
-<div class="shell">
-<aside class="sidebar">
-  <a class="brand" href="#main"><img src="logo.png" alt=""><span>seha<span class="brand-ti">TI</span><small>Student community</small></span></a>
-  <div class="side-label">WORKSPACE</div>
-  <nav id="navigation" aria-label="Demo navigation">
-    <button data-view="feed" aria-current="page"><span class="nav-icon" aria-hidden="true">⌂</span> Feed</button>
-    <button data-view="friends"><span class="nav-icon" aria-hidden="true">♙</span> Friends</button>
-    <button data-view="messages"><span class="nav-icon" aria-hidden="true">✉</span> Messages</button>
-    <button data-view="rooms"><span class="nav-icon" aria-hidden="true">▤</span> Study rooms</button>
-    <button data-view="notifications"><span class="nav-icon" aria-hidden="true">◉</span> Notifications <span id="badge" class="badge">2</span></button>
-    <button data-view="admin"><span class="nav-icon" aria-hidden="true">⚙</span> Admin preview</button>
-  </nav>
-  <div class="sidebar-bottom"><div class="avatar blue">D</div><div><strong>Demo Student</strong><small>Information Technology</small></div></div>
-  <button id="reset" class="outline reset">Reset demo</button>
-</aside>
-<main id="main" tabindex="-1">
-  <header class="page-header"><div><p class="eyebrow">PROJECT SHOWCASE</p><h1 id="heading">Community feed</h1><p id="subheading">See what classmates are discussing.</p></div><a class="outline source" href="https://github.com/mattzxxyy/sehaTI" target="_blank" rel="noopener">View PHP/MySQL source ↗</a></header>
-  <div id="view" aria-live="polite"></div>
-  <footer class="footer">This is a front-end demonstration inspired by the original sehaTI academic group project. It is not the live PHP/MySQL application and does not connect to a server, real accounts, or student records.</footer>
-</main>
-<aside class="context"><div class="card context-card"><span class="eyebrow">ABOUT THE PROJECT</span><h2>Learn together, grow together.</h2><p>sehaTI was built to help students in the same IT cohort connect, share knowledge and collaborate.</p><div class="tags"><span>PHP</span><span>PDO</span><span>MySQL</span><span>JavaScript</span></div><hr><span class="eyebrow">TRY IT</span><ol><li>Write a post or like one.</li><li>Accept a friend request or send a demo message.</li><li>Join a study room and reply.</li><li>Explore the admin preview.</li></ol></div><div class="card context-card"><h3>Privacy by design</h3><p>All names and content here are examples. Reset the demo whenever you like. Nothing is sent to a backend.</p></div></aside>
-</div>
-<div id="toast" role="status" aria-live="polite"></div>
+<title>sehaTI | Beranda Demo</title>
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="assets/css/umum/dasar-aplikasi.css">
+<link rel="stylesheet" href="assets/css/mahasiswa/beranda.css">
+<link rel="stylesheet" href="assets/css/umum/tata-letak.css">
+<link rel="stylesheet" href="assets/css/mahasiswa/komponen-beranda.css">
+<link rel="stylesheet" href="assets/css/umum/responsif-mahasiswa.css">
+<link rel="stylesheet" href="assets/css/mahasiswa/detail-mahasiswa.css">
+<link rel="stylesheet" href="assets/css/umum/ponsel-sehati.css">
+<link rel="stylesheet" href="assets/css/umum/notifikasi-sidebar.css">
+<link rel="stylesheet" href="demo.css">
 <script src="demo.js" defer></script>
+</head>
+<body class="aplikasi-mahasiswa halaman-beranda">
+<div class="layout">
+<a class="lompat-konten" href="#konten">Langsung ke konten</a>
+<div class="bilah-ponsel">
+<a class="merek-sehati" href="#konten" data-view="feed"><img src="logo.png" alt="" width="32" height="32"><span>seha<b>TI</b></span></a>
+<a class="cari-ponsel" href="#konten" data-view="notifications" aria-label="Notifikasi"><svg class="ikon-menu"><use href="assets/ikon/mahasiswa.svg#notifikasi"></use></svg></a>
+<button class="buka-menu" type="button" id="toggleMenu" aria-controls="menu-mahasiswa" aria-expanded="false" aria-label="Menu"><svg class="ikon-menu"><use href="assets/ikon/mahasiswa.svg#menu"></use></svg><span>Menu</span></button>
+</div>
+<aside class="sidebar menu-interaktif" id="menu-mahasiswa" aria-label="Navigasi mahasiswa">
+<div class="bagian-atas">
+<a class="merek-sehati" href="#konten" data-view="feed"><img src="logo.png" alt="" width="40" height="40"><span>seha<b>TI</b></span></a>
+<form class="pencarian" id="searchForm" role="search"><span class="ikon-cari"><svg class="ikon-menu"><use href="assets/ikon/mahasiswa.svg#cari"></use></svg></span><input type="search" name="q" placeholder="Cari di sehaTI" aria-label="Cari di sehaTI" maxlength="80"></form>
+<nav class="menu-utama" id="navigation" aria-label="Menu utama">
+<a class="tautan-menu" href="#konten" data-view="feed" aria-current="page"><svg class="ikon-menu"><use href="assets/ikon/mahasiswa.svg#beranda"></use></svg><span>Beranda</span></a>
+<a class="tautan-menu" href="#konten" data-view="notifications"><svg class="ikon-menu"><use href="assets/ikon/mahasiswa.svg#notifikasi"></use></svg><span>Notifikasi</span><span id="badge" class="demo-badge">2</span></a>
+<a class="tautan-menu" href="#konten" data-view="announcements"><svg class="ikon-menu"><use href="assets/ikon/mahasiswa.svg#pengumuman"></use></svg><span>Pengumuman</span></a>
+<a class="tautan-menu" href="#konten" data-view="friends"><svg class="ikon-menu"><use href="assets/ikon/mahasiswa.svg#teman"></use></svg><span>Teman</span></a>
+<a class="tautan-menu" href="#konten" data-view="messages"><svg class="ikon-menu"><use href="assets/ikon/mahasiswa.svg#pesan"></use></svg><span>Pesan</span></a>
+<a class="tautan-menu" href="#konten" data-view="rooms"><svg class="ikon-menu"><use href="assets/ikon/mahasiswa.svg#belajar"></use></svg><span>Ruang Belajar</span></a>
+</nav>
+<button class="tulis-menu" type="button" data-compose>Buat Postingan</button>
+<nav class="menu-bantuan" aria-label="Bantuan dan pengaturan">
+<a class="tautan-menu" href="#konten" data-view="feedback"><svg class="ikon-menu"><use href="assets/ikon/mahasiswa.svg#masukan"></use></svg><span>Saran &amp; Masukan</span></a>
+<a class="tautan-menu" href="#konten" data-view="settings"><svg class="ikon-menu"><use href="assets/ikon/mahasiswa.svg#pengaturan"></use></svg><span>Pengaturan</span></a>
+</nav>
+</div>
+<div><div class="profile"><a href="#konten" data-view="settings"><span class="sehati-avatar sehati-corak-0 avatar-menu">MD</span><span><strong>Mahasiswa Demo</strong><small>Angkatan 2026</small></span></a><button class="tombol-keluar" type="button" id="reset" aria-label="Reset demo" title="Reset demo"><svg class="ikon-menu"><use href="assets/ikon/mahasiswa.svg#keluar"></use></svg></button></div><div class="demo-sidebar-foot"><a href="#konten" data-view="admin">Pratinjau admin</a> · <a href="../../index.html#proyek">Portofolio</a></div></div>
+</aside>
+<div class="latar-menu-ponsel" id="backdrop" hidden aria-hidden="true"></div>
+<nav class="pintasan-ponsel" aria-label="Pintasan mahasiswa">
+<a href="#konten" data-view="feed"><svg class="ikon-menu"><use href="assets/ikon/mahasiswa.svg#beranda"></use></svg><span>Beranda</span></a>
+<a href="#konten" data-view="friends"><svg class="ikon-menu"><use href="assets/ikon/mahasiswa.svg#teman"></use></svg><span>Teman</span></a>
+<a href="#konten" data-view="messages"><svg class="ikon-menu"><use href="assets/ikon/mahasiswa.svg#pesan"></use></svg><span>Pesan</span></a>
+<a href="#konten" data-view="rooms"><svg class="ikon-menu"><use href="assets/ikon/mahasiswa.svg#belajar"></use></svg><span>Belajar</span></a>
+</nav>
+<main class="konten-kolom" id="konten" tabindex="-1"><div class="isi-halaman">
+<div class="demo-info"><div><strong>Demo interaktif sehaTI</strong><small>UI asli · Data fiktif · Berjalan di browser, tanpa database</small></div><div class="demo-links"><span>Portofolio:</span><a href="../../index.html#proyek">ID</a> / <a href="../../index-en.html#proyek">EN</a><a href="https://github.com/mattzxxyy/sehaTI" target="_blank" rel="noopener">Source code ↗</a></div></div>
+<header class="kepala-linimasa"><div><h1 id="heading">Beranda</h1><p id="subheading">Postingan terbaru mahasiswa TI</p></div><button class="tombol-tulis" data-compose id="composeButton">Buat Postingan</button></header>
+<div id="view" aria-live="polite"></div>
+<p class="demo-footer">Simulasi front-end menggunakan gaya dan aset sehaTI yang asli. Tidak terhubung ke akun, pesan, atau database mahasiswa sebenarnya.</p>
+</div></main>
+</div>
+<dialog id="buat-postingan" class="kartu-penulis dialog-interaktif" aria-labelledby="judulBuatPostingan"><header class="kepala-penulis"><h2 id="judulBuatPostingan">Buat Postingan</h2><button class="tutup-penulis" type="button" data-close aria-label="Tutup">×</button></header><form id="postForm"><div class="penulis-aktif"><span class="avatar-profil">MD</span><strong>Mahasiswa Demo</strong></div><label for="isiPostingan">Isi postingan</label><textarea id="isiPostingan" name="isi" rows="5" maxlength="1000" placeholder="Apa yang ingin kamu bagikan?" required></textarea><div class="hitung-isi">Maksimal 1.000 karakter</div><label for="kategoriPostingan">Kategori</label><select id="kategoriPostingan" name="kategori"><option>Cerita</option><option>Diskusi</option><option>Pertanyaan</option></select><footer class="kaki-penulis"><button class="batal-penulis" type="button" data-close>Batal</button><button class="tombol-tulis" type="submit">Terbitkan</button></footer></form></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>

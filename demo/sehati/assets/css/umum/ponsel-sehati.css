@@ -1,0 +1,634 @@
+/* Lapisan penyesuaian lintas halaman untuk layar kecil; aturan ruang belajar awal juga memperbaiki susunan pada layar lebih lebar. */
+/* Susunan kartu ruang diselaraskan pada berbagai ukuran; penyesuaian khusus ponsel dibatasi oleh media query berikutnya. */
+.rb-room-list {
+  gap: 12px;
+}
+.rb-wrap .rb-room {
+  border: 1px solid #dce5ed;
+  border-radius: 14px;
+  background: #fff;
+  padding: 18px;
+}
+.rb-wrap .rb-room-actions .rb-btn {
+  min-height: 44px;
+}
+.rb-wrap .rb-meta {
+  font-size: 0.85rem;
+  gap: 8px 14px;
+}
+.rb-wrap .rb-schedule {
+  margin-top: 8px;
+}
+.rb-wrap .rb-category {
+  border-radius: 6px;
+}
+.rb-wrap .rb-tabs {
+  margin-top: 12px;
+}
+.rb-wrap .rb-head {
+  padding-bottom: 12px;
+}
+.rb-wrap .rb-head > div {
+  min-width: 0;
+}
+.rb-wrap .rb-room-title a {
+  line-height: 1.4;
+}
+@media (max-width: 767.98px) {
+  body.aplikasi-mahasiswa {
+    --bilah-atas: 64px;
+    --bilah-bawah: 66px;
+    --kanvas: #f6f8fb;
+    --nav: #fff;
+  }
+  .aplikasi-mahasiswa .layout > #konten {
+    background: #f6f8fb;
+    padding-inline: clamp(14px, 4vw, 24px);
+    padding-top: 22px;
+  }
+  .aplikasi-mahasiswa .layout > .bilah-ponsel {
+    min-height: 64px;
+    padding: calc(6px + env(safe-area-inset-top))
+      max(12px, env(safe-area-inset-right)) 6px
+      max(14px, env(safe-area-inset-left));
+    gap: 5px;
+    background: #fff;
+  }
+  .aplikasi-mahasiswa .bilah-ponsel .merek-sehati {
+    font-size: 1.4rem;
+    letter-spacing: -0.045em;
+    gap: 6px;
+  }
+  .aplikasi-mahasiswa .bilah-ponsel .merek-sehati img {
+    width: 34px;
+    height: 34px;
+  }
+  .aplikasi-mahasiswa .bilah-ponsel :is(.buka-menu, .cari-ponsel) {
+    width: 44px;
+    min-width: 44px;
+    min-height: 44px;
+    flex: 0 0 44px;
+    border-radius: 10px;
+    padding: 0;
+    color: #244e7c;
+  }
+  .aplikasi-mahasiswa .bilah-ponsel :is(.buka-menu, .cari-ponsel) .ikon-menu {
+    width: 22px;
+    height: 22px;
+  }
+  .aplikasi-mahasiswa .bilah-ponsel .buka-menu > span {
+    display: none;
+  }
+  .aplikasi-mahasiswa .bilah-ponsel .buka-menu[aria-expanded="true"] {
+    background: #e8eef6;
+  }
+  .aplikasi-mahasiswa .pintasan-ponsel {
+    background: #fff;
+    min-height: 66px;
+    gap: 4px;
+    padding: 5px max(8px, env(safe-area-inset-right))
+      calc(5px + env(safe-area-inset-bottom))
+      max(8px, env(safe-area-inset-left));
+  }
+  .aplikasi-mahasiswa .pintasan-ponsel a {
+    align-content: center;
+    gap: 4px;
+    padding: 5px 2px;
+    min-height: 54px;
+    border-radius: 10px;
+  }
+  .aplikasi-mahasiswa .pintasan-ponsel a[aria-current] {
+    background: #eaf0f8;
+    color: #244e7c;
+  }
+  .aplikasi-mahasiswa .pintasan-ponsel a .ikon-menu {
+    width: 23px;
+    height: 23px;
+  }
+  .aplikasi-mahasiswa .pintasan-ponsel a span:not(.sehati-badge-notif) {
+    font-size: 12px;
+    line-height: 1.25;
+  }
+  .aplikasi-mahasiswa .layout > .sidebar.menu-interaktif.menu-terbuka {
+    width: min(100%, 360px);
+    background: #fff;
+  }
+  .aplikasi-mahasiswa .isi-halaman :is(h1),
+  .aplikasi-admin .badan-konten .kepala-admin h1 {
+    font-size: clamp(1.6rem, 6vw, 1.95rem);
+    line-height: 1.22;
+    letter-spacing: -0.035em;
+  }
+  .aplikasi-mahasiswa
+    .isi-halaman
+    :is(.rb-head, .pg-head, .sm-head, .pt-head, .kepala-linimasa, .notif-kepala)
+    p,
+  .aplikasi-admin .kepala-admin p {
+    font-size: 0.94rem;
+    line-height: 1.55;
+    color: #526174;
+  }
+  .aplikasi-mahasiswa .isi-halaman > header {
+    padding-bottom: 16px;
+  }
+  .aplikasi-mahasiswa .rb-wrap .rb-head {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 8px 10px;
+    align-items: center;
+    padding: 0 0 16px;
+  }
+  .aplikasi-mahasiswa .rb-wrap .rb-head > div {
+    display: contents;
+  }
+  .rb-head h1 {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .rb-head p {
+    grid-column: 1/-1;
+    grid-row: 2;
+    margin: 0;
+  }
+  .rb-head .rb-back {
+    grid-column: 1/-1;
+    grid-row: 1;
+    min-height: 36px;
+    margin: 0;
+  }
+  .rb-head:has(.rb-back) h1 {
+    grid-row: 2;
+    grid-column: 1/-1;
+  }
+  .rb-head:has(.rb-back) p {
+    grid-row: 3;
+  }
+  .rb-head > .rb-btn {
+    grid-column: 2;
+    grid-row: 1;
+    min-height: 44px;
+    padding-inline: 13px;
+  }
+  .rb-wrap .rb-tabs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0;
+    background: #fff;
+    border: 1px solid #dce5ed;
+    border-radius: 11px;
+    padding: 4px;
+    margin: 0 0 22px;
+  }
+  .rb-wrap .rb-tabs a {
+    justify-content: center;
+    min-height: 44px;
+    padding: 8px 5px;
+    border: 0;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    text-align: center;
+  }
+  .rb-wrap .rb-tabs a[aria-current] {
+    background: #eaf0f8;
+    color: #244e7c;
+  }
+  .rb-wrap .rb-list-title {
+    margin: 18px 0 12px;
+  }
+  .rb-wrap .rb-list-title h2 {
+    font-size: 1.06rem;
+    line-height: 1.4;
+  }
+  .rb-wrap .rb-list-title > span {
+    font-size: 0.83rem;
+    white-space: nowrap;
+  }
+  .rb-wrap .rb-room {
+    grid-template-columns: 44px minmax(0, 1fr);
+    align-items: start;
+    gap: 12px;
+    padding: 16px;
+  }
+  .rb-wrap .rb-room-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+  }
+  .rb-wrap .rb-room-main {
+    grid-column: 2;
+  }
+  .rb-wrap .rb-room-title {
+    gap: 6px 8px;
+  }
+  .rb-wrap .rb-room-title a {
+    font-size: 1rem;
+  }
+  .rb-wrap .rb-room p {
+    font-size: 0.94rem;
+    margin: 8px 0 12px;
+    line-height: 1.55;
+  }
+  .rb-wrap .rb-room-actions {
+    grid-column: 1/-1;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: stretch;
+    gap: 8px;
+    margin: 0;
+    justify-content: stretch;
+  }
+  .rb-wrap .rb-room > .rb-room-actions {
+    padding-top: 12px;
+    border-top: 1px solid #e6edf3;
+  }
+  .rb-wrap .rb-room-actions > * {
+    flex: 1 1 110px;
+    min-width: 0;
+  }
+  .rb-wrap .rb-room-actions > form > .rb-btn {
+    width: 100%;
+  }
+  .rb-wrap .rb-room-actions :is(.rb-btn, .rb-link) {
+    justify-content: center;
+    min-height: 44px;
+    white-space: normal;
+    text-align: center;
+  }
+  .rb-wrap .rb-meta {
+    font-size: 0.83rem;
+    gap: 7px 12px;
+  }
+  .rb-wrap .rb-meta > span {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  .rb-wrap .rb-card {
+    padding: 16px;
+    border-radius: 14px;
+  }
+  .rb-wrap .rb-room-info-top {
+    display: grid;
+    grid-template-columns: 44px minmax(0, 1fr);
+    align-items: start;
+    gap: 10px;
+  }
+  .rb-wrap .rb-room-info-top > .rb-room-actions {
+    grid-column: 1/-1;
+    margin: 0;
+  }
+  .rb-wrap .rb-date-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .rb-wrap .rb-form-actions > .rb-btn {
+    flex: 1 1 100px;
+    white-space: normal;
+    text-align: center;
+  }
+  .rb-wrap .rb-post {
+    background: #fff;
+    border: 1px solid #dce5ed;
+    border-radius: 14px;
+    padding: 16px;
+    margin: 0 0 12px;
+  }
+  .rb-wrap .rb-post-body {
+    font-size: 0.98rem;
+  }
+  .rb-wrap .rb-action {
+    min-height: 44px;
+  }
+  .rb-wrap .rb-menu summary {
+    min-width: 44px;
+    min-height: 44px;
+  }
+  .rb-wrap .rb-form label {
+    font-size: 0.94rem;
+  }
+  .rb-wrap .rb-form :is(input, select, textarea) {
+    font-size: 16px;
+    min-height: 44px;
+  }
+  .halaman-beranda .isi-halaman .kartu-postingan {
+    background: #fff;
+    border: 1px solid #dce5ed;
+    border-radius: 14px;
+    margin: 0 0 12px;
+    padding: 15px 14px 10px;
+  }
+  .halaman-beranda .isi-halaman .pilihan-postingan > summary {
+    right: 12px;
+    top: 11px;
+    min-width: 40px;
+    min-height: 40px;
+  }
+  .halaman-beranda .isi-halaman .isi-postingan {
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+  .halaman-beranda .isi-halaman .interaksi-postingan {
+    padding-top: 5px;
+    border-top: 1px solid #e7edf3;
+  }
+  .halaman-beranda
+    .isi-halaman
+    :is(.tombol-reaksi, .diskusi-postingan > summary) {
+    min-height: 44px;
+  }
+  .halaman-beranda .diskusi-postingan[open] > summary {
+    margin-left: 98px;
+  }
+  .aplikasi-mahasiswa .sh-komentar-balon {
+    background: #edf2f7;
+  }
+  .aplikasi-mahasiswa .pg-card,
+  .aplikasi-mahasiswa .sm-item {
+    background: #fff;
+    border-radius: 14px;
+    padding: 16px;
+  }
+  .aplikasi-mahasiswa .pg-isi,
+  .aplikasi-mahasiswa .sm-item p {
+    font-size: 0.96rem;
+    line-height: 1.65;
+  }
+  .aplikasi-mahasiswa .notif-kepala {
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: flex-start;
+  }
+  .aplikasi-mahasiswa .notif-kepala > div {
+    flex: 1 1 180px;
+  }
+  .aplikasi-mahasiswa .notif-kepala form {
+    margin: 0;
+  }
+  .aplikasi-mahasiswa .notif-baris {
+    padding: 14px 8px;
+    gap: 8px 12px;
+  }
+  .aplikasi-mahasiswa .notif-isi {
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+  .aplikasi-mahasiswa .notif-waktu {
+    font-size: 0.8rem;
+  }
+  .aplikasi-mahasiswa .tm-nav {
+    gap: 4px;
+  }
+  .aplikasi-mahasiswa .tm-nav a {
+    min-height: 48px;
+    justify-content: center;
+  }
+  .aplikasi-mahasiswa .tm-orang {
+    padding-block: 16px;
+  }
+  .aplikasi-mahasiswa .tm-aksi {
+    gap: 8px;
+  }
+  .aplikasi-mahasiswa .tm-aksi-berteman > * {
+    flex: 1 1 105px;
+  }
+  .aplikasi-mahasiswa .tm-aksi-berteman > form > button {
+    width: 100%;
+  }
+  .aplikasi-mahasiswa .pt-actions > .pt-btn,
+  .aplikasi-mahasiswa .sm-actions > .sm-send {
+    flex: 1;
+    min-height: 46px;
+  }
+  .aplikasi-mahasiswa .pt-section {
+    padding-block: 20px;
+  }
+  .aplikasi-mahasiswa .pt-option {
+    min-height: 60px;
+  }
+  .aplikasi-mahasiswa .pt-security summary {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .aplikasi-mahasiswa .ps-chat .ps-kepala {
+    padding: 8px 0 12px;
+  }
+  .aplikasi-mahasiswa .ps-riwayat .gelembung-pesan {
+    font-size: 0.96rem;
+    line-height: 1.5;
+  }
+  .aplikasi-mahasiswa .ps-inbox .pilihan-pesan {
+    padding-block: 12px;
+  }
+  .aplikasi-mahasiswa .ps-chat .form-pesan {
+    gap: 8px;
+    padding-block: 10px 4px;
+  }
+  .aplikasi-mahasiswa .ps-chat .form-pesan :is(.ps-kirim, .ps-suka) {
+    min-width: 44px;
+    min-height: 44px;
+  }
+  .aplikasi-admin .layout > #konten {
+    padding: 22px clamp(14px, 4vw, 24px) calc(var(--bilah-bawah) + 24px);
+  }
+  .aplikasi-admin .badan-konten {
+    padding: 0;
+  }
+  .aplikasi-admin .badan-konten > .kepala-admin {
+    margin-bottom: 22px;
+  }
+  .aplikasi-admin
+    :is(
+      .mhs-filter,
+      .daftar-pencarian,
+      .moderasi-filter,
+      .bantuan-filter,
+      .masukan-filter,
+      .pengumuman-filter
+    ) {
+    gap: 8px;
+  }
+  .aplikasi-admin
+    :is(
+      .daftar-kolom-cari,
+      .mhs-filter .form-select,
+      .daftar-pencarian .form-control
+    ) {
+    min-height: 46px;
+  }
+  .aplikasi-admin
+    :is(.mhs-baris, .bantuan-baris, .moderasi-baris, .daftar-baris) {
+    padding-block: 16px;
+  }
+  .aplikasi-admin
+    :is(.mhs-detail, .daftar-detail, .moderasi-detail, .masukan-detail) {
+    border-radius: 14px;
+    padding: 16px;
+  }
+  .aplikasi-admin
+    :is(
+      .mhs-tindakan,
+      .daftar-tindakan,
+      .moderasi-tindakan,
+      .pengumuman-actions,
+      .pengaturan-actions
+    )
+    > .btn {
+    min-height: 44px;
+    white-space: normal;
+    text-align: center;
+  }
+  .aplikasi-admin .pintasan-ponsel a span:not(.sehati-badge-notif) {
+    font-size: 11px;
+  }
+  .aplikasi-mahasiswa :is(dialog, .ps-editor) {
+    max-width: calc(100vw - 24px);
+    max-height: calc(100dvh - 24px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+}
+@media (max-width: 359px) {
+  .aplikasi-mahasiswa .bilah-ponsel .merek-sehati {
+    font-size: 1.22rem;
+  }
+  .aplikasi-mahasiswa .bilah-ponsel .merek-sehati img {
+    width: 29px;
+    height: 29px;
+  }
+  .rb-wrap .rb-room {
+    grid-template-columns: 36px minmax(0, 1fr);
+    padding: 13px;
+    gap: 10px;
+  }
+  .rb-wrap .rb-room-icon {
+    width: 36px;
+    height: 36px;
+  }
+  .rb-wrap .rb-room-info-top {
+    grid-template-columns: 36px minmax(0, 1fr);
+  }
+  .aplikasi-mahasiswa .rb-wrap .rb-head:has(> .rb-btn) h1 {
+    grid-column: 1/-1;
+  }
+  .aplikasi-mahasiswa .rb-wrap .rb-head > .rb-btn {
+    grid-row: 3;
+    grid-column: 1/-1;
+    justify-self: stretch;
+  }
+}
+@media (min-width: 768px) and (max-width: 1100px) {
+  .rb-wrap .rb-room {
+    grid-template-columns: 44px minmax(0, 1fr);
+  }
+  .rb-wrap .rb-room > .rb-room-actions {
+    grid-column: 2;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+  }
+}
+@media (max-width: 991.98px) {
+  body:has(.form-shell) {
+    background: #f3f6fa;
+  }
+  body:has(.form-shell) .panel-kanan {
+    background: #f3f6fa;
+    min-height: 100dvh;
+  }
+  body:has(.form-shell) .logo-mobile {
+    width: 72px;
+    height: 72px;
+    filter: none;
+  }
+  body:has(.form-shell) .form-shell {
+    background: #fff;
+    border: 1px solid #dce5ed;
+    border-radius: 18px;
+    box-shadow: none;
+    max-width: 460px;
+    color: #20334b;
+  }
+  body:has(.form-shell) .judul-form {
+    font-size: clamp(1.55rem, 5vw, 1.9rem);
+    line-height: 1.25;
+  }
+  body:has(.form-shell)
+    .form-shell
+    :is(
+      input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]),
+      select,
+      textarea
+    ) {
+    font-size: 16px;
+    min-height: 44px;
+  }
+  body:has(.form-shell) .form-shell button[type="submit"] {
+    min-height: 46px;
+  }
+}
+@media (max-height: 420px) and (max-width: 767.98px) {
+  .aplikasi-mahasiswa .layout > .bilah-ponsel {
+    min-height: 54px;
+    padding-block: 4px;
+  }
+  .aplikasi-mahasiswa .pintasan-ponsel {
+    min-height: 52px;
+    padding-block: 2px;
+  }
+  .aplikasi-mahasiswa .pintasan-ponsel a {
+    min-height: 48px;
+    gap: 2px;
+  }
+  .aplikasi-mahasiswa .layout > #konten {
+    padding-top: 12px;
+  }
+}
+
+/* Jadwal tetap sejajar dengan ikon, termasuk rentang waktu yang panjang. */
+.rb-wrap .rb-schedule {
+  display: grid;
+  grid-template-columns: 16px minmax(0, 1fr);
+  align-items: start;
+  gap: 7px;
+}
+.rb-wrap .rb-schedule > span {
+  display: block;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.rb-wrap .rb-schedule > svg {
+  margin-top: 3px;
+}
+@media (max-width: 767.98px) {
+  .halaman-beranda .isi-halaman .kepala-linimasa {
+    border-bottom: 0;
+    margin-bottom: 12px;
+  }
+  .halaman-beranda .isi-halaman .kepala-postingan {
+    display: grid;
+    grid-template-columns: 36px minmax(0, 1fr);
+    align-items: start;
+    gap: 5px 10px;
+    padding-right: 42px;
+  }
+  .halaman-beranda .kepala-postingan .avatar-postingan {
+    grid-row: 1 / span 2;
+    width: 36px;
+    height: 36px;
+  }
+  .halaman-beranda .kepala-postingan .info-penulis {
+    grid-column: 2;
+  }
+  .halaman-beranda .kepala-postingan .kategori-postingan {
+    grid-column: 2;
+    justify-self: start;
+    margin: 0;
+  }
+  .halaman-beranda .isi-halaman .pilihan-postingan > summary {
+    right: 10px;
+    top: 10px;
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    min-height: 44px;
+  }
+}

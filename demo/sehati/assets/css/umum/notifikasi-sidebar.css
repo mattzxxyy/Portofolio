@@ -1,0 +1,76 @@
+/* Badge notifikasi dan pesan pada navigasi desktop serta ponsel, dengan dukungan status tersembunyi. */
+/* Badge notifikasi sehaTI: sejajar di menu, menempel pada ikon di navigasi bawah. */
+.sehati-badge-notif {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  margin-inline-start: auto;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  box-sizing: border-box;
+  border-radius: 999px;
+  background: #244f9b;
+  color: #fff;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0;
+  text-align: center;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  pointer-events: none;
+}
+
+/* Badge memakai ruang tautan yang tersedia agar ikon dan label navigasi tetap sejajar. */
+:is(.sidebar, .menu-kampus) a:has(> .sehati-badge-notif) {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+}
+
+:is(.sidebar, .menu-kampus) a[aria-current="page"] > .sehati-badge-notif {
+  background: #183b78;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.85);
+}
+
+/* Pada navigasi bawah, badge berada di sudut kanan atas ikon. */
+:is(.nav-bawah, .pintasan-ponsel) a:has(> .sehati-badge-notif) {
+  position: relative;
+}
+
+:is(.nav-bawah, .pintasan-ponsel) a > .sehati-badge-notif {
+  position: absolute;
+  inset-block-start: 2px;
+  inset-inline-start: calc(50% + 5px);
+  inset-inline-end: auto;
+  z-index: 1;
+  margin: 0;
+  min-width: 17px;
+  height: 17px;
+  padding: 0 4px;
+  font-size: 10px;
+  box-shadow: 0 0 0 2px #fff;
+}
+
+/* Jumlah nol tetap disembunyikan oleh atribut hidden dari JavaScript. */
+.sehati-badge-notif[hidden] {
+  display: none !important;
+}
+
+/* Badge untuk ikon notifikasi pada bilah ponsel. */
+.sehati-notif-ponsel {
+  position: relative;
+}
+.sehati-notif-ponsel .sehati-badge-notif {
+  position: absolute;
+  top: 0;
+  right: 0;
+  min-width: 16px;
+  height: 16px;
+  font-size: 9px;
+  padding: 0 3px;
+  pointer-events: none;
+}
