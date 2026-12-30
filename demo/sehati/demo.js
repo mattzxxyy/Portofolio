@@ -109,7 +109,9 @@ const renderers = {feed,notifications:notices,announcements,friends,messages,roo
 function render() {
   $(".profile strong").textContent = localized(state.profile);
   $(".penulis-aktif strong").textContent = localized(state.profile);
-  $(".profile .sehati-avatar").textContent = String(localized(state.profile)).split(" ").filter(Boolean).map(s=>s[0]).filter((v,i,a)=>i===0||i===a.length-1).join("").toUpperCase();
+  const initials = String(localized(state.profile)).split(" ").filter(Boolean).map(s=>s[0]).filter((v,i,a)=>i===0||i===a.length-1).join("").toUpperCase();
+  $(".profile .sehati-avatar").textContent = initials;
+  $(".penulis-aktif .avatar-profil").textContent = initials;
   $("#heading").textContent = meta[current][lang === "en" ? 1 : 0];
   $("#subheading").textContent = meta[current][lang === "en" ? 3 : 2];
   document.title = "sehaTI | " + $("#heading").textContent;
