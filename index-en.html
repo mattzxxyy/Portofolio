@@ -12,7 +12,7 @@
       integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
       crossorigin="anonymous"
     />
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="style.css?v=projects-20261230" />
     <link rel="icon" href="assets/favicon.jpg" />
   </head>
   <body data-bs-spy="scroll" data-bs-target="#menuNavigasi">
@@ -490,33 +490,53 @@
       <!-- Daftar proyek: hasil latihan pemrograman menggunakan bahasa C -->
       <section class="bagian py-5" id="proyek">
         <div class="pembungkus-bagian container px-4">
-          <div class="text-center mb-5">
-            <h2 class="fw-bold mb-3">
-              Selected <span class="aksen-proyek">Projects.</span>
-            </h2>
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-8 col-xl-7">
-                <p class="text-body-secondary mb-0 pengantar-proyek mx-auto">
-                  Selected academic and personal projects, from a PHP-based group application to small C programming exercises.
-                </p>
-              </div>
-            </div>
+          <div class="text-center mb-4 mb-lg-5">
+            <h2 class="fw-bold mb-3">Selected <span class="aksen-proyek">Projects.</span></h2>
+            <p class="text-body-secondary pengantar-proyek mx-auto mb-0">A selection of my web development projects and programming exercises.</p>
           </div>
 
-          <div class="row g-4">
-            <div class="col-12">
-              <article class="card kartu-proyek h-100 rounded-4 overflow-hidden">
-                <div class="card-body p-4 p-lg-5">
-                  <span class="label-proyek-kelompok small mb-2 d-inline-block">Featured academic group project</span>
-                  <h3 class="judul-proyek h4 fw-bold mb-3">sehaTI — Student Social Network</h3>
-                  <p class="deskripsi-proyek lh-base mb-3">A web platform created to help our 2026 Information Technology cohort get to know one another, share information and learn together. I worked on the backend as part of the team.</p>
-                  <p class="materi-proyek mb-3 small lh-base"><strong>Stack:</strong> PHP, PDO, MySQL, HTML, CSS, JavaScript and Bootstrap.</p>
-                  <div class="d-flex flex-wrap gap-2"><a href="demo/sehati/index.html?lang=en" class="btn btn-primary tombol-aksen rounded-3 px-3 py-2 fw-semibold">Live Demo ↗</a><a href="https://github.com/mattzxxyy/sehaTI" class="btn tombol-unduh-proyek rounded-3 px-3 py-2 fw-semibold" target="_blank" rel="noopener noreferrer">View Project on GitHub</a></div><p class="small text-body-secondary mt-2 mb-0">Interactive browser demo with fictional data; the original PHP/MySQL project can be run locally using the GitHub instructions.</p>
-                </div>
-              </article>
+          <article class="project-feature">
+            <div class="project-feature-copy">
+              <div class="project-kicker"><span class="project-dot"></span>FEATURED PROJECT</div>
+              <p class="project-meta">Team project · 2026</p>
+              <h3 class="project-name"><img src="demo/sehati/logo.png" alt="" width="44" height="44"> sehaTI</h3>
+              <p class="project-subtitle">Student Social Network</p>
+              <p class="project-description">A platform for USU Information Technology students to share information, build friendships, and learn together.</p>
+              <div class="project-role"><span>My contribution</span><strong>Backend development</strong></div>
+              <ul class="project-stack list-unstyled" aria-label="Technology"><li>PHP</li><li>MySQL</li><li>PDO</li><li>JavaScript</li><li>Bootstrap</li></ul>
+              <div class="project-actions">
+                <a class="project-action project-action-primary" href="demo/sehati/index.html?lang=en">Live Demo <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+                <a class="project-action project-action-secondary" href="https://github.com/mattzxxyy/sehaTI" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6M16 6l6 6-6 6M14 3l-4 18"/></svg> Source Code</a>
+              </div>
+              <p class="project-footnote">Browser demo with fictional data. The original PHP/MySQL backend is available on GitHub for local setup.</p>
             </div>
+            <div class="project-feature-visual">
+              <div class="project-window">
+                <a class="project-window-link" href="demo/sehati/index.html?lang=en" aria-label="Preview the sehaTI interface"></a>
+                <div class="project-window-bar" aria-hidden="true">
+                  <span class="window-lights"><i></i><i></i><i></i></span>
+                  <span class="window-address">sehaTI</span>
+                  <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg>
+                </div>
+                <div class="project-window-preview" inert aria-hidden="true">
+                  <iframe src="demo/sehati/index.html" title="sehaTI interface" tabindex="-1" loading="lazy"></iframe>
+                </div>
+              </div>
+            </div>
+          </article>
 
-            <!-- Proyek 1: program biodata untuk menampilkan nama, umur, dan tinggi badan -->
+          <details class="project-lab">
+            <summary class="lab-summary">
+              <span class="lab-icon"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6M16 6l6 6-6 6M14 3l-4 18"/></svg></span>
+              <span class="lab-heading">
+                <span class="lab-kicker">COURSEWORK</span>
+                <span class="lab-title">C Programming Lab</span>
+                <span class="lab-description">6 programming exercises · Source code and program output</span>
+              </span>
+              <span class="lab-toggle"><span class="lab-closed">View exercises</span><span class="lab-open">Hide exercises</span><svg aria-hidden="true" class="lab-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+            </summary>
+            <div class="row g-3 lab-exercises">
+              <!-- Proyek 1: program biodata untuk menampilkan nama, umur, dan tinggi badan -->
             <div class="col-12 col-md-6 col-lg-4">
               <div class="card kartu-proyek h-100 rounded-4 overflow-hidden">
                 <a
@@ -748,7 +768,8 @@
                 </div>
               </div>
             </div>
-          </div>
+            </div>
+          </details>
         </div>
       </section>
 

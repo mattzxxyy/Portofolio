@@ -11,7 +11,7 @@
       integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
       crossorigin="anonymous"
     />
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="style.css?v=projects-20261230" />
     <link rel="icon" href="assets/favicon.jpg" />
   </head>
   <body data-bs-spy="scroll" data-bs-target="#menuNavigasi">
@@ -492,33 +492,53 @@
       <!-- Daftar proyek: hasil latihan pemrograman menggunakan bahasa C -->
       <section class="bagian py-5" id="proyek">
         <div class="pembungkus-bagian container px-4">
-          <div class="text-center mb-5">
-            <h2 class="fw-bold mb-3">
-              Proyek <span class="aksen-proyek">Saya.</span>
-            </h2>
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-8 col-xl-7">
-                <p class="text-body-secondary mb-0 pengantar-proyek mx-auto">
-                  Proyek kelompok dan hasil latihan pemrograman yang saya kembangkan selama kuliah.
-                </p>
-              </div>
-            </div>
+          <div class="text-center mb-4 mb-lg-5">
+            <h2 class="fw-bold mb-3">Proyek <span class="aksen-proyek">Saya.</span></h2>
+            <p class="text-body-secondary pengantar-proyek mx-auto mb-0">Pilihan proyek pengembangan web dan latihan pemrograman saya.</p>
           </div>
 
-          <div class="row g-4">
-            <div class="col-12">
-              <article class="card kartu-proyek h-100 rounded-4 overflow-hidden">
-                <div class="card-body p-4 p-lg-5">
-                  <span class="label-proyek-kelompok small mb-2 d-inline-block">Proyek kelompok unggulan</span>
-                  <h3 class="judul-proyek h4 fw-bold mb-3">sehaTI — Jejaring Sosial Mahasiswa</h3>
-                  <p class="deskripsi-proyek lh-base mb-3">Platform berbasis web yang dibuat untuk membantu mahasiswa Teknologi Informasi angkatan 2026 saling mengenal, berbagi informasi, dan belajar bersama. Saya berkontribusi pada bagian backend dalam proyek kelompok ini.</p>
-                  <p class="materi-proyek mb-3 small lh-base"><strong>Teknologi:</strong> PHP, PDO, MySQL, HTML, CSS, JavaScript and Bootstrap.</p>
-                  <div class="d-flex flex-wrap gap-2"><a href="demo/sehati/index.html" class="btn btn-primary tombol-aksen rounded-3 px-3 py-2 fw-semibold">Live Demo ↗</a><a href="https://github.com/mattzxxyy/sehaTI" class="btn tombol-unduh-proyek rounded-3 px-3 py-2 fw-semibold" target="_blank" rel="noopener noreferrer">Lihat Proyek di GitHub</a></div><p class="small text-body-secondary mt-2 mb-0">Demo interaktif memakai data fiktif. Proyek PHP/MySQL asli dapat dijalankan secara lokal dengan panduan di GitHub.</p>
-                </div>
-              </article>
+          <article class="project-feature">
+            <div class="project-feature-copy">
+              <div class="project-kicker"><span class="project-dot"></span>PROYEK UNGGULAN</div>
+              <p class="project-meta">Proyek kelompok · 2026</p>
+              <h3 class="project-name"><img src="demo/sehati/logo.png" alt="" width="44" height="44"> sehaTI</h3>
+              <p class="project-subtitle">Jejaring Sosial Mahasiswa</p>
+              <p class="project-description">Platform untuk mahasiswa Teknologi Informasi USU berbagi informasi, membangun pertemanan, dan belajar bersama.</p>
+              <div class="project-role"><span>Kontribusi saya</span><strong>Pengembangan backend</strong></div>
+              <ul class="project-stack list-unstyled" aria-label="Teknologi"><li>PHP</li><li>MySQL</li><li>PDO</li><li>JavaScript</li><li>Bootstrap</li></ul>
+              <div class="project-actions">
+                <a class="project-action project-action-primary" href="demo/sehati/index.html">Live Demo <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+                <a class="project-action project-action-secondary" href="https://github.com/mattzxxyy/sehaTI" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6M16 6l6 6-6 6M14 3l-4 18"/></svg> Kode Sumber</a>
+              </div>
+              <p class="project-footnote">Demo di browser dengan data fiktif. Backend PHP/MySQL tersedia di GitHub untuk dijalankan secara lokal.</p>
             </div>
+            <div class="project-feature-visual">
+              <div class="project-window">
+                <a class="project-window-link" href="demo/sehati/index.html" aria-label="Pratinjau tampilan sehaTI"></a>
+                <div class="project-window-bar" aria-hidden="true">
+                  <span class="window-lights"><i></i><i></i><i></i></span>
+                  <span class="window-address">sehaTI</span>
+                  <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg>
+                </div>
+                <div class="project-window-preview" inert aria-hidden="true">
+                  <iframe src="demo/sehati/index.html" title="Antarmuka sehaTI" tabindex="-1" loading="lazy"></iframe>
+                </div>
+              </div>
+            </div>
+          </article>
 
-            <!-- Proyek 1: program biodata untuk menampilkan nama, umur, dan tinggi badan -->
+          <details class="project-lab">
+            <summary class="lab-summary">
+              <span class="lab-icon"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6M16 6l6 6-6 6M14 3l-4 18"/></svg></span>
+              <span class="lab-heading">
+                <span class="lab-kicker">LATIHAN KULIAH</span>
+                <span class="lab-title">Lab Pemrograman C</span>
+                <span class="lab-description">6 latihan dasar pemrograman · Kode sumber dan hasil program</span>
+              </span>
+              <span class="lab-toggle"><span class="lab-closed">Lihat latihan</span><span class="lab-open">Tutup latihan</span><svg aria-hidden="true" class="lab-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+            </summary>
+            <div class="row g-3 lab-exercises">
+              <!-- Proyek 1: program biodata untuk menampilkan nama, umur, dan tinggi badan -->
             <div class="col-12 col-md-6 col-lg-4">
               <div class="card kartu-proyek h-100 rounded-4 overflow-hidden">
                 <a
@@ -755,7 +775,8 @@
                 </div>
               </div>
             </div>
-          </div>
+            </div>
+          </details>
         </div>
       </section>
 
